@@ -28,7 +28,7 @@
           inherit version;
           src = pkgs.lib.cleanSource ./.;
           subPackages = [ "cmd/protoc-gen-aip-lint" ];
-          vendorHash = "sha256-pqrPTxxLfLocWQlDlY30cSqiP+rxuLmfFYw+nlgL+Uk=";
+          vendorHash = "sha256-+BudiD8fzFlDbnnTWzFf/C4eR+2+30Flr/xZ5a+O3GE=";
           # The standard library only uses cgo for net and os/user, which fall
           # back to pure Go without it. The Linux binary is then static, so the
           # release asset runs on any distribution, not only under Nix.
